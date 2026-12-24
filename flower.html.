@@ -1,0 +1,718 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+
+<title>The Flower Diary</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #65545a;
+    background-color: #fff8f6;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    background-color: #f8e2e8;
+}
+
+header h1 {
+    color: #b76e85;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #896b75;
+    font-style: italic;
+}
+
+/* MENU */
+
+nav {
+    background-color: #fffdf9;
+    padding: 12px 5px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #f0dce2;
+}
+
+nav a {
+    color: #a75f78;
+    text-decoration: none;
+    margin: 0 7px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e17d9d;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 15px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #f1dce2;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px #ead9df;
+}
+
+h2 {
+    color: #bd758c;
+    border-bottom: 2px solid #f3dce4;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #b76e85;
+}
+
+p {
+    color: #65545a;
+}
+
+/* TRANG CHỦ */
+
+.hero {
+    text-align: center;
+    background-color: #fcecf0;
+    border-radius: 18px;
+    padding: 25px 15px;
+}
+
+.hero .flower {
+    font-size: 75px;
+}
+
+.hero h2 {
+    border: none;
+}
+
+.intro {
+    color: #a75f78;
+}
+
+/* BỘ SƯU TẬP */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.flower-box {
+    text-align: center;
+    background-color: #fff5f6;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #f1dce2;
+}
+
+.flower-box img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.flower-box p {
+    font-weight: bold;
+    color: #a75f78;
+}
+
+/* BẢNG */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #e8cbd5;
+    padding: 9px 5px;
+    text-align: center;
+}
+
+th {
+    background-color: #f8e2e8;
+    color: #96566c;
+}
+
+/* VIDEO YOUTUBE */
+
+.youtube-box h3 {
+    color: #b76e85;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.video-frame {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 14px;
+    margin: 12px 0 15px;
+    background-color: #f8e2e8;
+    border: 1px solid #f1dce2;
+}
+
+.video-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.video-description {
+    text-align: center;
+    color: #896b75;
+    margin: 10px 0 25px;
+}
+
+/* HOA VÀ TUỔI THIẾU NIÊN */
+
+.thong-diep {
+    text-align: center;
+    background: #fff0f5;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    color: #c04b78;
+    line-height: 1.8;
+}
+
+.thong-diep h2 {
+    color: #e75480;
+}
+
+/* BIỂU MẪU */
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px;
+    margin: 7px 0 14px;
+    border: 1px solid #e7cbd4;
+    border-radius: 9px;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #e9b6c7;
+    background-color: #fff9fb;
+}
+
+button {
+    background-color: #d995aa;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b76e85;
+}
+
+a {
+    color: #b76e85;
+}
+
+/* CHÂN TRANG */
+
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    background-color: #f8e2e8;
+    color: #896b75;
+    margin-top: 25px;
+}
+
+/* ĐIỆN THOẠI */
+
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 4px;
+        font-size: 12px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 14px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .flower-box {
+        padding: 8px;
+    }
+
+    .flower-box img {
+        height: 110px;
+    }
+
+    .thong-diep {
+        padding: 15px;
+        margin: 12px 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <h1>🌷 THE FLOWER DIARY 🌷</h1>
+    <p>Nhật ký của những loài hoa</p>
+    <p>Where flowers bloom, so does hope.</p>
+</header>
+
+<!-- MENU -->
+
+<nav>
+    <a href="#home">Trang chủ</a>
+    <a href="#about">Giới thiệu</a>
+    <a href="#flowers">Các loài hoa</a>
+    <a href="#meaning">Ý nghĩa</a>
+    <a href="#video-hoa">Video</a>
+    <a href="#contact">Chia sẻ</a>
+</nav>
+
+<main class="container">
+
+<!-- 1. TRANG CHỦ -->
+
+<section class="hero" id="home">
+
+    <div class="flower">🌸</div>
+
+    <h2>Welcome to The Flower Diary</h2>
+
+    <p class="intro">
+        Chào mừng bạn đến với khu vườn nhỏ,
+        nơi lưu giữ vẻ đẹp và câu chuyện của những loài hoa.
+    </p>
+
+    <p>
+        Mỗi bông hoa đều mang một vẻ đẹp riêng,
+        giống như mỗi con người đều có câu chuyện của mình.
+    </p>
+
+</section>
+
+<!-- 2. GIỚI THIỆU -->
+
+<section class="card" id="about">
+
+    <h2>🌷 1. Giới thiệu về thế giới hoa</h2>
+
+    <p>
+        Hoa là món quà tuyệt đẹp mà thiên nhiên ban tặng
+        cho cuộc sống. Không chỉ làm đẹp cho cảnh vật,
+        hoa còn mang đến niềm vui, sự bình yên và cảm xúc
+        tích cực cho con người.
+    </p>
+
+    <p>
+        <b>Mỗi loài hoa là một câu chuyện.</b>
+        Có loài tượng trưng cho tình yêu,
+        có loài đại diện cho nghị lực,
+        cũng có loài gợi nhắc chúng ta về sự dịu dàng
+        và lòng biết ơn.
+    </p>
+
+    <p id="thongdiep">
+        "Hãy nở hoa theo cách riêng của bạn."
+    </p>
+
+</section>
+
+<!-- 3. BỘ SƯU TẬP HOA -->
+
+<section class="card" id="flowers">
+
+    <h2>🌸 2. Bộ sưu tập những loài hoa</h2>
+
+    <p>
+        Cùng khám phá những loài hoa xinh đẹp
+        và những nét đặc trưng riêng của chúng.
+    </p>
+
+    <div class="gallery">
+
+        <div class="flower-box">
+            <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=500"
+                 alt="Hoa hồng">
+            <p>🌹 Hoa hồng</p>
+            <small>Biểu tượng của tình yêu.</small>
+        </div>
+
+        <div class="flower-box">
+            <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=500"
+                 alt="Hoa tulip">
+            <p>🌷 Hoa tulip</p>
+            <small>Đại diện cho sự hoàn hảo.</small>
+        </div>
+
+        <div class="flower-box">
+            <img src="https://www.maisiejanes.com/cdn/shop/articles/closeup_sunflower_186207-1.jpg?crop=center&height=2048&v=1759100519&width=2048"
+                 alt="Hoa hướng dương">
+            <p>🌻 Hướng dương</p>
+            <small>Niềm tin và hy vọng.</small>
+        </div>
+
+        <div class="flower-box">
+            <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=500"
+                 alt="Hoa lavender">
+            <p>💜 Lavender</p>
+            <small>Sự bình yên và dịu dàng.</small>
+        </div>
+
+        <div class="flower-box">
+            <img src="https://images.unsplash.com/photo-1658666577718-e4bffa3e0252?fm=jpg&w=500"
+                 alt="Hoa cẩm tú cầu">
+            <p>💐 Cẩm tú cầu</p>
+            <small>Lòng biết ơn và sự chân thành.</small>
+        </div>
+
+        <div class="flower-box">
+            <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?w=500"
+                 alt="Hoa anh đào">
+            <p>🌸 Anh đào</p>
+            <small>Vẻ đẹp và sự trân trọng hiện tại.</small>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- 4. KIẾN THỨC VỀ HOA -->
+
+<section class="card">
+
+    <h2>🌼 3. Những điều thú vị về hoa</h2>
+
+    <h3>Đặc điểm của thế giới hoa</h3>
+
+    <ul>
+        <li>Hoa có nhiều hình dáng và màu sắc.</li>
+        <li>Mỗi loài hoa có đặc điểm sinh trưởng riêng.</li>
+        <li>Hoa góp phần duy trì hệ sinh thái.</li>
+        <li>Nhiều loài hoa thu hút ong và bướm.</li>
+    </ul>
+
+    <h3>Cách chăm sóc hoa</h3>
+
+    <ol>
+        <li>Chọn đất và chậu phù hợp.</li>
+        <li>Tưới nước vừa đủ.</li>
+        <li>Cung cấp ánh sáng thích hợp.</li>
+        <li>Chăm sóc và theo dõi sự phát triển.</li>
+    </ol>
+
+</section>
+
+<!-- 5. BẢNG Ý NGHĨA HOA -->
+
+<section class="card" id="meaning">
+
+    <h2>🌺 4. Bảng ý nghĩa các loài hoa</h2>
+
+    <table>
+
+        <tr>
+            <th>Loài hoa</th>
+            <th>Màu sắc</th>
+            <th>Ý nghĩa</th>
+        </tr>
+
+        <tr>
+            <td>Hoa hồng</td>
+            <td>Đỏ, hồng</td>
+            <td>Tình yêu</td>
+        </tr>
+
+        <tr>
+            <td>Tulip</td>
+            <td>Đỏ, vàng</td>
+            <td>Hạnh phúc</td>
+        </tr>
+
+        <tr>
+            <td>Hướng dương</td>
+            <td>Vàng</td>
+            <td>Hy vọng</td>
+        </tr>
+
+        <tr>
+            <td>Lavender</td>
+            <td>Tím</td>
+            <td>Bình yên</td>
+        </tr>
+
+        <tr>
+            <td>Cẩm tú cầu</td>
+            <td>Xanh, hồng</td>
+            <td>Biết ơn</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- 6. VIDEO TỔNG HỢP VỀ HOA -->
+
+<section class="card" id="video-hoa">
+
+    <h2>🎬 5. Khám phá thế giới các loài hoa</h2>
+
+    <p>
+        Cùng bước vào thế giới muôn màu của thiên nhiên,
+        khám phá vẻ đẹp đa dạng và những thông điệp
+        ý nghĩa mà các loài hoa mang đến cho cuộc sống.
+    </p>
+
+    <div class="youtube-box">
+
+        <h3>🌸 Thế giới muôn hoa</h3>
+
+        <div class="video-frame">
+            <iframe
+    src="https://www.youtube.com/embed/su8NNkppvNA"
+    title="Video 1 - Thế giới muôn hoa"
+    allowfullscreen
+    loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+        </div>
+
+        <p class="video-description">
+            Mỗi loài hoa đều sở hữu vẻ đẹp và màu sắc riêng.
+            Không chỉ tô điểm cho thiên nhiên, hoa còn tượng trưng
+            cho tình yêu, niềm vui, hy vọng và những cảm xúc
+            tốt đẹp trong cuộc sống.
+        </p>
+
+        <h3>💐 Vẻ đẹp và ý nghĩa của trong cuộc sống</h3>
+
+        <div class="video-frame">
+            <iframe
+                src="https://www.youtube.com/embed/cAAxUnSt3Xs"
+                title="Vẻ đẹp và ý nghĩa của những loài hoa"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <p class="video-description">
+            Hoa không chỉ mang vẻ đẹp bên ngoài mà còn gửi gắm
+            nhiều thông điệp sâu sắc. Qua những sắc hoa,
+            chúng ta cảm nhận được tình yêu thiên nhiên,
+            sự trân trọng cuộc sống và những hy vọng tươi đẹp.
+        </p>
+
+    </div>
+
+<!-- ÂM NHẠC THIÊN NHIÊN -->
+<div class="video-description" style="
+    text-align:center;
+    padding:25px;
+    margin:25px 0;
+    background:#fff0f5;
+    border-radius:18px;
+">
+
+    <h3 style="color:#c16e88;">
+        🎵 Thưởng thức âm nhạc thiên nhiên
+    </h3>
+
+    <p>
+        Hãy thư giãn và cảm nhận những giai điệu
+        dịu dàng từ thiên nhiên.
+    </p>
+
+    <audio controls preload="metadata" style="width:100%;">
+        <source src="nhac.mp3" type="audio/mpeg">
+    </audio>
+
+    <p style="color:#a75f78;">
+        🌸 Một chút âm nhạc, một chút bình yên!
+    </p>
+
+</div>
+  
+    <p style="text-align:center; color:#a75f78;">
+        🌷 Mỗi bông hoa là một nét đẹp, cùng nhau tạo nên
+        khu vườn rực rỡ của cuộc sống!
+    </p>
+
+</section>
+
+<!-- 7. HOA VÀ TUỔI THIẾU NIÊN -->
+
+<section class="card" id="contact">
+
+    <div class="thong-diep">
+
+        <h2>🌷 Hoa và tuổi thiếu niên 🌷</h2>
+
+        <p>
+            Tuổi thiếu niên như đóa hoa vừa nở,<br>
+            Mang ước mơ tô đẹp những chân trời.<br>
+            Dẫu nắng gió vẫn vươn mình khoe sắc,<br>
+            Tỏa hương đời bằng sức trẻ tuyệt vời.
+        </p>
+
+        <p>
+            Mỗi loài hoa mang một vẻ đẹp riêng,
+            cũng như mỗi người trẻ đều có ước mơ
+            và giá trị riêng để tỏa sáng.
+        </p>
+
+    </div>
+
+    <!-- BIỂU MẪU -->
+
+    <h2>💌 6. Chia sẻ cùng The Flower Diary</h2>
+
+    <p>
+        Hãy chia sẻ loài hoa mà bạn yêu thích
+        và gửi một thông điệp nhỏ đến khu vườn nhé!
+    </p>
+
+    <form action="#" method="get">
+
+        <label>Họ và tên:</label>
+
+        <input type="text"
+               name="hoten"
+               placeholder="Nhập họ và tên của bạn"
+               required>
+
+        <label>Địa chỉ email:</label>
+
+        <input type="email"
+               name="email"
+               placeholder="Nhập email">
+
+        <label>Loài hoa yêu thích:</label>
+
+        <select name="hoa">
+            <option>Hoa hồng</option>
+            <option>Hoa tulip</option>
+            <option>Hoa hướng dương</option>
+            <option>Hoa lavender</option>
+            <option>Hoa cẩm tú cầu</option>
+            <option>Hoa anh đào</option>
+        </select>
+
+        <label>Thông điệp của bạn:</label>
+
+        <textarea name="thongdiep"
+                  rows="4"
+                  placeholder="Viết đôi điều bạn muốn chia sẻ..."></textarea>
+
+        <button type="submit">Gửi chia sẻ 💗</button>
+
+        <button type="reset">Nhập lại</button>
+
+    </form>
+
+</section>
+
+<!-- THÔNG ĐIỆP CUỐI -->
+
+<section class="card" style="text-align:center">
+
+    <h2>🌷 A MESSAGE FOR YOU 🌷</h2>
+
+    <p>
+        Cuộc sống cũng giống như một khu vườn,
+        mỗi người đều có thời điểm nở hoa của riêng mình.
+    </p>
+
+    <p>
+        Đừng vội vàng so sánh bản thân với bất kỳ ai.
+        Hãy kiên nhẫn, yêu thương chính mình
+        và không ngừng phát triển mỗi ngày.
+    </p>
+
+    <h3 style="color:#c16e88">
+        "Bloom beautifully, in your own time."
+    </h3>
+
+    <p>Chúc bạn luôn rực rỡ như những đóa hoa! 💗</p>
+
+</section>
+
+</main>
+
+<!-- CHÂN TRANG -->
+
+<footer>
+
+    <h3>🌸 THE FLOWER DIARY 🌸</h3>
+
+    <p>Nhật ký của những loài hoa</p>
+
+    <p>Thiết kế và thực hiện: DƯƠNG THỊ MỸ HUỆ 12A8</p>
+
+    <p>© 2026 - A little garden of happiness</p>
+
+</footer>
+<div style="text-align:center; margin:25px;">
+    <a href="./index.html" style="
+        display:inline-block;
+        padding:12px 25px;
+        background:#d98da5;
+        color:white;
+        text-decoration:none;
+        border-radius:25px;
+        font-weight:bold;">
+        🏠 QUAY VỀ TRANG CHỦ
+    </a>
+</div>
+</body>
+</html>
+
