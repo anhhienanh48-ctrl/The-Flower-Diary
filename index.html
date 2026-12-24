@@ -1,0 +1,541 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HOME PAGE - Dương Thị Mỹ Huệ</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    color: #65545a;
+    background: #fff8f6;
+}
+
+header {
+    text-align: center;
+    padding: 40px 15px;
+    background: #f8e2e8;
+}
+
+header h1 {
+    color: #b76e85;
+    font-size: 30px;
+}
+
+header p {
+    color: #896b75;
+    font-style: italic;
+}
+
+nav {
+    background: white;
+    text-align: center;
+    padding: 13px 5px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #f0dce2;
+}
+
+nav a {
+    display: inline-block;
+    color: #a75f78;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 5px 7px;
+}
+
+nav a:hover {
+    color: #e17d9d;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 15px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    margin: 20px 0;
+    border: 1px solid #f1dce2;
+    border-radius: 17px;
+    box-shadow: 0 3px 12px #ead9df;
+}
+
+h2 {
+    color: #bd758c;
+    border-bottom: 2px solid #f3dce4;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #b76e85;
+}
+
+/* TRANG CHỦ */
+
+.hero {
+    text-align: center;
+    background: #fcecf0;
+    border-radius: 18px;
+    padding: 30px 15px;
+    margin-top: 20px;
+}
+
+.hero .flower {
+    font-size: 65px;
+}
+
+.hero h2 {
+    border: none;
+}
+
+.intro {
+    color: #a75f78;
+    font-weight: bold;
+}
+
+/* ẢNH VÀ GIỚI THIỆU */
+
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 230px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid #f8e2e8;
+    box-shadow: 0 5px 15px #ead9df;
+}
+
+.profile-name {
+    font-size: 22px;
+    color: #b76e85;
+    font-weight: bold;
+}
+
+/* THÔNG TIN */
+
+.info {
+    background: #fff5f7;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* SỞ THÍCH */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+}
+
+.item {
+    text-align: center;
+    padding: 18px 8px;
+    background: #fff5f7;
+    border: 1px solid #f1dce2;
+    border-radius: 13px;
+}
+
+.item .icon {
+    font-size: 35px;
+}
+
+.item p {
+    color: #a75f78;
+    font-weight: bold;
+}
+
+/* ƯỚC MƠ */
+
+.dream {
+    background: #fff0f5;
+    padding: 22px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* LIÊN KẾT WEBSITE HOA */
+
+.flower-link {
+    text-align: center;
+    padding: 28px 15px;
+    background: linear-gradient(135deg,#fce5ed,#fff5f7);
+    border-radius: 16px;
+}
+
+.flower-link .decoration {
+    font-size: 55px;
+}
+
+.flower-link h2 {
+    border: none;
+}
+
+.flower-button {
+    display: inline-block;
+    background: #d995aa;
+    color: white;
+    text-decoration: none;
+    padding: 13px 24px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.flower-button:hover {
+    background: #b76e85;
+}
+
+/* THÔNG ĐIỆP */
+
+.message {
+    text-align: center;
+    background: #fff0f5;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px 10px;
+    background: #f8e2e8;
+    color: #896b75;
+    margin-top: 25px;
+}
+
+/* MOBILE */
+
+@media(max-width:480px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        font-size: 12px;
+        margin: 4px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .profile img {
+        width: 200px;
+        height: 250px;
+    }
+
+    .gallery {
+        gap: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <h1>🌷 MY PERSONAL WORLD 🌷</h1>
+    <p>A little space about myself</p>
+    <p>Welcome to my world! ♡</p>
+</header>
+
+<!-- MENU -->
+
+<nav>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT ME</a>
+    <a href="#school">MY SCHOOL</a>
+    <a href="#interests">INTERESTS</a>
+    <a href="#dream">MY DREAM</a>
+    <a href="#flower">FLOWER WORLD</a>
+</nav>
+
+<main class="container">
+
+<!-- 1. HOME -->
+
+<section class="hero" id="home">
+
+    <div class="flower">🌸</div>
+
+    <h2>Welcome to My Personal World</h2>
+
+    <p class="intro">
+        HELLO EVERYONE! ♡
+    </p>
+
+    <p>
+        Xin chào! Chào mừng mọi người đến với
+        không gian cá nhân của mình.
+    </p>
+
+    <p>
+        Đây là nơi lưu giữ những câu chuyện,
+        sở thích, ước mơ và những điều
+        tạo nên thế giới riêng của mình.
+    </p>
+
+    <p>
+        Be yourself and bloom beautifully!
+    </p>
+
+</section>
+
+<!-- 2. ABOUT ME -->
+
+<section class="card" id="about">
+
+    <h2>🌷 1. ABOUT ME - GIỚI THIỆU BẢN THÂN</h2>
+
+    <div class="profile">
+
+        <img src="IMG_20261221_193312.jpg"
+     alt="Ảnh của Mỹ Huệ"
+     style="
+       width:100%;
+       max-width:450px;
+       height:auto;
+       object-fit:contain;
+       display:block;
+       margin:20px auto;
+       border-radius:20px;
+     ">
+      
+        <p class="profile-name">
+            DƯƠNG THỊ MỸ HUỆ
+        </p>
+
+        <p>Welcome to my little world ♡</p>
+
+    </div>
+
+    <p>
+        Xin chào! Mình là Dương Thị Mỹ Huệ.
+        Mình là một học sinh đang trên hành trình
+        học tập, khám phá bản thân và trưởng thành
+        qua từng ngày.
+    </p>
+
+    <p>
+        Mình yêu thích những điều nhẹ nhàng,
+        vẻ đẹp của thiên nhiên và những khoảnh khắc
+        bình dị trong cuộc sống.
+    </p>
+
+    <p>
+        Mình tin rằng mỗi người đều có một câu chuyện,
+        một ước mơ và một vẻ đẹp riêng.
+    </p>
+
+</section>
+
+<!-- 3. MY SCHOOL -->
+
+<section class="card" id="school">
+
+    <h2>🏫 2. MY SCHOOL - NGÔI TRƯỜNG CỦA MÌNH</h2>
+
+    <div class="info">
+
+        <p><b>👩‍🎓 Họ và tên:</b> Dương Thị Mỹ Huệ</p>
+
+        <p><b>🏫 Trường:</b> THPT Lê Hồng Phong</p>
+
+        <p><b>📚 Lớp:</b> 12A8</p>
+
+        <p><b>📅 Niên khóa:</b> 2026 - 2027</p>
+
+    </div>
+
+    <p>
+        Trường học là nơi mình tiếp thu kiến thức,
+        gặp gỡ bạn bè và lưu giữ những kỷ niệm
+        đẹp của tuổi học trò.
+    </p>
+
+    <p>
+        Mỗi ngày đến trường là một cơ hội
+        để học hỏi, khám phá và hoàn thiện bản thân.
+    </p>
+
+</section>
+
+<!-- 4. MY INTERESTS -->
+
+<section class="card" id="interests">
+    <h2>💗 3. MY INTERESTS - SỞ THÍCH</h2>
+
+    <p>
+        Những điều mình yêu thích
+        và muốn khám phá:
+    </p>
+
+    <div class="gallery">
+
+        <div class="item">
+            <div class="icon">🌷</div>
+            <p>Hoa và thiên nhiên</p>
+        </div>
+
+        <div class="item">
+            <div class="icon">🎵</div>
+            <p>Âm nhạc</p>
+        </div>
+
+        <div class="item">
+            <div class="icon">📸</div>
+            <p>Chụp ảnh</p>
+        </div>
+
+        <div class="item">
+            <div class="icon">💻</div>
+            <p>Công nghệ</p>
+        </div>
+
+        <div class="item">
+            <div class="icon">📖</div>
+            <p>Học hỏi điều mới</p>
+        </div>
+
+        <div class="item">
+            <div class="icon">🌈</div>
+            <p>Khám phá cuộc sống</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- 5. MY DREAM -->
+
+<section class="card" id="dream">
+
+    <h2>✨ 4. MY DREAM - ƯỚC MƠ</h2>
+
+    <div class="dream">
+
+        <div style="font-size:45px;">🌸</div>
+
+        <h3>Growing up, growing dreams</h3>
+
+        <p>
+            Mình mong muốn mỗi ngày đều có thể
+            học hỏi thêm những điều mới,
+            khám phá khả năng của bản thân
+            và từng bước thực hiện những mục tiêu
+            trong tương lai.
+        </p>
+
+        <p>
+            Dù con đường phía trước có nhiều thử thách,
+            mình hy vọng luôn giữ được sự cố gắng,
+            niềm tin và tinh thần lạc quan.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- 6. LIÊN KẾT THE FLOWER DIARY -->
+
+<section class="card" id="flower">
+
+    <div class="flower-link">
+
+        <div class="decoration">🌷🌸🌻</div>
+
+        <h2>5. MY FLOWER WORLD</h2>
+
+        <h3>THE FLOWER DIARY</h3>
+
+        <p>
+            Bên cạnh trang cá nhân,
+            mình còn xây dựng một khu vườn nhỏ
+            dành riêng cho thế giới các loài hoa.
+        </p>
+
+        <p>
+            Nơi khám phá vẻ đẹp thiên nhiên,
+            ý nghĩa của từng loài hoa
+            và những thông điệp về tuổi trẻ,
+            ước mơ và cuộc sống.
+        </p>
+
+        <!-- LIÊN KẾT ĐẾN FILE HOA -->
+
+        <a class="flower-button" href="flower.html">
+    🌸 KHÁM PHÁ THE FLOWER DIARY
+        </a>
+
+    </div>
+
+</section>
+
+<!-- 7. MESSAGE -->
+
+<section class="card message">
+
+    <h2>💌 A LITTLE MESSAGE</h2>
+
+    <p>
+        "Mỗi người đều là một đóa hoa
+        mang vẻ đẹp và hành trình riêng."
+    </p>
+
+    <p>
+        Hãy luôn tin tưởng bản thân,
+        trân trọng những điều giản dị
+        và không ngừng phát triển.
+    </p>
+
+    <h3>Bloom in your own way! 🌷</h3>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>🌸 MY PERSONAL WORLD 🌸</h3>
+
+    <p>Designed by Dương Thị Mỹ Huệ</p>
+
+    <p>THPT Lê Hồng Phong | 12A8</p>
+
+    <p>Academic Year: 2026 - 2027</p>
+
+    <p>© 2026 - My Little Personal Space ♡</p>
+
+</footer>
+
+</body>
+</html>
+
